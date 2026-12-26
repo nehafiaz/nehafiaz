@@ -96,9 +96,6 @@ Open to full-stack & AI Engineering roles
 | **AI Project** *(in progress)* | An LLM-powered application currently in development | LLMs · RAG · Agents |
 
 <br/>
-
-## GitHub Activity
-
 <!-- <div align="center">
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=nehafiaz&theme=tokyonight" alt="stats" />
